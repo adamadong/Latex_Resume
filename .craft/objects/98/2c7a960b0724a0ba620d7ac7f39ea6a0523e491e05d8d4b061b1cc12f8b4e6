@@ -1,0 +1,96 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% !Mode:: "TeX:UTF-8"
+
+\documentclass{resume}
+\usepackage{zh_CN-Adobefonts_external} % Simplified Chinese Support using external fonts (./fonts/zh_CN-Adobe/)
+%\usepackage{zh_CN-Adobefonts_internal} % Simplified Chinese Support using system fonts
+\usepackage{linespacing_fix} % disable extra space before next section
+\usepackage{cite}
+
+\begin{document}
+\pagenumbering{gobble} % suppress displaying page number
+
+\resumeHeader{董泽辰}{%
+  \email{dong.zechen@foxmail.com} \textperiodcentered\ 
+  \phone{133 7092 6285} \textperiodcentered\
+  \birthdate{2001.10} 
+  %\homepage[https://adamadong.github.io/Personal-CV/]{https://adamadong.github.io/Personal-CV/}
+}{dong.jpg}
+  
+\section{\faUser\  个人简介}
+\begin{itemize}
+    \item[-] 北京航空航天大学硕士二年级在读学生，主要研究方向是\textbf{集群网络可靠性建模}
+    \item[-] 此前在法国马赛根据通用工程师培养方案交换学习两年，有良好的数学物理基础，了解多门计算机语言，具备跨学科协作能力 
+    \item[-] 自学能力优秀，有丰富的团队协作经验，具备项目管理相关知识
+\end{itemize}
+\section{\faGraduationCap\ 教育背景}
+\datedsubsection{\textbf{北京航空航天大学\ 中法工程师学院}, 北京}{2023 -- 至今}
+\textit{在读硕士研究生}\ \textbf{系统工程}
+\datedsubsection{\textbf{地中海中央理工学院(École Centrale Méditerranée)},马赛,法国}{2022 -- 2024}
+\textit{通用工程师学生}\ 双学位交换培养项目 GPA 3.67
+\datedsubsection{\textbf{北京航空航天大学\ 中法工程师学院}, 北京}{2019 -- 2023}
+\textit{本科}\ \textbf{数学与应用数学}
+
+
+\section{\faFlask\ 研究经历}
+\datedsubsection{\textbf{硕士论文：《基于集合通信的计算网络可靠性试验剖面建模方法》}}{2024年11月-至今}
+研究计算网络可靠性，提出集合通信生成模型，探索基于网络拓扑及流量生成的可靠性优化方法。
+\datedsubsection{\textbf{计算网络可靠性分析与评估研究}}{2024年6月-至今}
+负责构建计算网络可靠性试验剖面，研究网络结构、通信协议与流量调度的影响，提出优化策略以提升网络可靠性
+\section{\faUsers\ 实习/项目经历}
+
+\datedsubsection{\textbf{某Browser-Server架构系统开发}}{2024年9月-至今}
+\role{系统架构师}{}
+基于Node.JS Express框架，主导系统架构设计与功能开发
+
+\datedsubsection{\textbf{烟台海森大数据有限公司},烟台,山东}{2023年7月-2023年8月}
+\role{信息收集助理}{}
+\begin{itemize}
+    \item 主要负责利用Python爬虫收集信息，提供可用科技新闻网站列表建议。
+    \item 学习和了解团队基于机器学习和大数据的反应材料常用名与专用名翻译项目。
+    \item 参与利用命名分类复杂中间产物的讨论，介绍相关理论用于提供知识参考，补充团队知识储备。
+\end{itemize}
+
+
+
+\datedsubsection{\textbf{记忆金属发电结构实现尝试}}{2023年3月 -- 2024年1月}
+\role{小组成员}{跨文化团队协作项目}
+%\begin{onehalfspacing}
+主要利用镍钛合金的超弹性，尝试实现对内能的二次利用。包括使用法语撰写项目中期文档，参与探索研究学习镍钛合金性质，参与设计及组装原型结构
+
+%\end{onehalfspacing}
+
+
+% Reference Test
+%\datedsubsection{\textbf{Paper Title\cite{zaharia2012resilient}}}{May. 2015}
+%An xxx optimized for xxx\cite{verma2015large}
+%\begin{itemize}
+%  \item main contribution
+%\end{itemize}
+
+\section{\faCogs\ 技能证书}
+% increase linespacing [parsep=0.5ex]
+\begin{itemize}[parsep=0.5ex]
+  \item 编程语言: Python(熟练), C++(基础), Java(基础)
+  \item 网页开发：html, css, Node.JS(熟练)
+  \item 语言能力: 英语 - 熟练(六级 556，TOEIC 965/990)； 法语 - 熟练(DALF C1等级)
+  
+\end{itemize}
+
+%\section{\faHeartO\ 获奖情况}
+%\datedline{\textit{第一名}, xxx 比赛}{2013 年6 月}
+%\datedline{其他奖项}{2015}
+
+%\section{\faInfo\ 其他}
+% increase linespacing [parsep=0.5ex]
+%\begin{itemize}
+    %\item 负责某晚会音频管理，包括与相关社团的对接交流，音响的摆放与控制，表演时音频播放等
+    %\item 获得研究生二等学业奖学金
+%\end{itemize}
+
+%% Reference
+%\newpage
+%\bibliographystyle{IEEETran}
+%\bibliography{mycite}
+\end{document}
